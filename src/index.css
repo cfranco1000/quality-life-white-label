@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --accent: #EEAEF6;
+  --accent-dim: #ffc7ffff;
+  --accent-light: #d494dcff;
+  --accent-bg-muted: #3e0845ff;
+
+  --bg-page: #282d5e;
+  --bg-card-1: #090E3F;
+  --bg-card-2: #243799;
+  --bg-card-3: #091158;
+  --bg-card-4: #000030;
+  --bg-card-5: #5A6ED8;
+  --bg-card-6: #000024;
+  --bg-surface: #161b4c;
+  --bg-neutral: #0d0d31;
+
+  --text-light: #e5dce6;
+  --text-dark: #000000;
+  --text-heading: #eeaef6;
+  --text-muted: #e5dce680;
+
+  --border-accent: #eeaef6;
+  --border-shape: #414677ff;
+  --border-neutral: rgba(255, 255, 255, 0.24);
+
+  --font-heading: 'Bricolage Grotesque', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+
+  --shadow-card: 0.5em 0.5em 0 0 var(--border-accent);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  color: var(--text-light);
+  background: var(--bg-page);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 0% 0%, #0b28ff80 0, #0b28ff00 50%),
+    radial-gradient(circle at 14.7% 47.1%, #7182ff80 0, #7182ff00 82.4%),
+    radial-gradient(circle at 29.4% 44.2%, #d7dcff80 0, #d7dcff00 64.7%),
+    linear-gradient(0deg, #0b28ff80 0%, #0b28ff80 100%);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  color: var(--text-heading);
+  line-height: 1.25;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-card-1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-shape);
+  border-radius: 4px;
+}
